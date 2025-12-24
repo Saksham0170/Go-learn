@@ -4,7 +4,7 @@ import "fmt"
 
 const age = 2
 
-// naam := 3     //var shorthand does nto works outside function
+// naam := 3     //var shorthand does not works outside function
 
 var naam = "saksham" //this works
 

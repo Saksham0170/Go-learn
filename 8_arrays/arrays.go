@@ -3,7 +3,7 @@ package main
 import "fmt"
 
 func main() {
-	var nums [4]int   //it has zeroed values intiall, all the values are 0 in case of int, for bool- false, for string it's empty string
+	var nums [4]int   //it has zeroed values intially, all the values are 0 in case of int, for bool- false, for string it's empty string
 	nums[0] = 1
 	nums[2] = 1
 	fmt.Println(len(nums))  //prints 4
